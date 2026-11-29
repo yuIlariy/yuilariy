@@ -1,5 +1,5 @@
 # 💫 About Yuilariy:
-Building vekgram (a custom Pyrogram client), full-stack Telegram bots, and AOSP builds with Python, aiohttp, and HTML/JS.
+Building vekgram (a custom Pyrogram client), full-stack Telegram bots, and AOSP builds.
 
 
 ## 🌐 Socials:
