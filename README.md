@@ -2,7 +2,7 @@
 
 # Hi there, I'm Ilariy 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3ECF8E&center=true&vCenter=true&width=640&lines=Building+vekgram+%E2%80%94+a+modern+async+Telegram+MTProto+framework;Full-stack+Telegram+bots+%26+AOSP+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=1000&lines=Building+vekgram+%E2%80%94+a+modern+async+Telegram+MTProto+framework;Full-stack+Telegram+bots+%26+Infinity+X+%26+AxionOS+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
 
 <p align="center">
   <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/Website-fastwhale.app-3ECF8E?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
@@ -20,7 +20,7 @@
 |:---|:---|
 | [**vekgram**](https://github.com/yuIlariy/vekgram) | Elegant, modern, async Telegram MTProto API framework for Python — a drop-in Pyrogram replacement powered by WarpCrypto |
 | **Telegram bots** | Full-stack bots for file management, renaming, and downloads (Pyrogram-based) |
-| **AOSP builds** | Unofficial Evolution X / PixelOS builds for Redmi 12C / POCO C55 (`earth`) |
+| **AOSP builds** | Unofficial Infinity X & AxionOS builds for Redmi 12C / POCO C55 (`earth`) |
 | [**FastWhale**](https://www.fastwhale.app) | Personal project site |
 
 ---
@@ -30,9 +30,7 @@
 <p>
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java">
 </p>
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
@@ -51,11 +49,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=yuilariy&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yuilariy&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" height="165">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yuilariy&theme=blue-green&hide_border=false" alt="GitHub streak">
+  <img src="https://github-readme-stats.shion.dev/api?username=yuilariy&show_icons=true&hide_border=true&theme=blue-green" alt="GitHub stats" height="140">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yuilariy&layout=compact&hide_border=true&theme=blue-green" alt="Top languages" height="140">
 </p>
 
 ---
