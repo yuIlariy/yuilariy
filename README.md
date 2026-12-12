@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/Website-fastwhale.app-3ECF8E?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/Telegram-@xspes-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/GitHub-yuIlariy-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/TikTok-@zeddilya-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
 </p>
@@ -18,10 +19,10 @@
 
 | Project | What it is |
 |:---|:---|
-| [**vekgram**](https://github.com/yuIlariy/vekgram) | Elegant, modern, async Telegram MTProto API framework for Python — a drop-in Pyrogram replacement powered by WarpCrypto |
-| **Telegram bots** | Full-stack bots for file management, renaming, and downloads (Pyrogram-based) |
-| **AOSP builds** | Unofficial Infinity X & AxionOS builds for Redmi 12C / POCO C55 (`earth`) |
-| [**FastWhale**](https://www.fastwhale.app) | Personal project site |
+| [**vekgram**](https://github.com/yuIlariy/vekgram) | Async Telegram MTProto framework — drop-in Pyrogram replacement |
+| **Telegram bots** | Full-stack file & download bots |
+| **AOSP builds** | Infinity X & AxionOS for Redmi 12C / POCO C55 (`earth`) |
+| [**FastWhale**](https://www.fastwhale.app) | Personal site |
 
 ---
 
@@ -59,6 +60,6 @@
 
 ### 🔐 NAming
 
-<sub>Open to collabs on Telegram tooling and Android builds — reach me on <a href="https://tiktok.com/@zeddilya">TikTok</a> or <a href="https://github.com/yuIlariy">GitHub</a>.</sub>
+<sub>Open to collabs on Telegram tooling and Android builds — reach me on <a href="https://t.me/xspes">Telegram</a> or <a href="https://tiktok.com/@zeddilya">TikTok</a>.</sub>
 
 </div>
