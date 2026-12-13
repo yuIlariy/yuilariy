@@ -5,10 +5,13 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=1000&lines=Building+vekgram+%E2%80%94+a+modern+async+Telegram+MTProto+framework;Full-stack+Telegram+bots+%26+Infinity+X+%26+AxionOS+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
 
 <p align="center">
-  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/Website-fastwhale.app-3ECF8E?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
-  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/Telegram-@xspes-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/GitHub-yuIlariy-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/TikTok-@zeddilya-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <sub>🔗&nbsp; find me</sub>
+</p>
+<p align="center">
+  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=for-the-badge&logo=google-chrome&logoColor=white" height="38" alt="Website"></a>&emsp;
+  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/Telegram-@xspes-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="38" alt="Telegram"></a>&emsp;
+  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/GitHub-yuIlariy-121011?style=for-the-badge&logo=github&logoColor=white" height="38" alt="GitHub"></a>&emsp;
+  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/TikTok-@zeddilya-000000?style=for-the-badge&logo=tiktok&logoColor=white" height="38" alt="TikTok"></a>
 </p>
 
 </div>
