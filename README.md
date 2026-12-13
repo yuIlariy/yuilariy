@@ -8,10 +8,13 @@
   <sub>🔗&nbsp; find me</sub>
 </p>
 <p align="center">
-  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=for-the-badge&logo=google-chrome&logoColor=white" height="38" alt="Website"></a>&emsp;
-  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/Telegram-@xspes-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="38" alt="Telegram"></a>&emsp;
-  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/GitHub-yuIlariy-121011?style=for-the-badge&logo=github&logoColor=white" height="38" alt="GitHub"></a>&emsp;
-  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/TikTok-@zeddilya-000000?style=for-the-badge&logo=tiktok&logoColor=white" height="38" alt="TikTok"></a>
+  🌐 <a href="https://www.fastwhale.app"><b>fastwhale.app</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/xspes"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="18" alt="Telegram"></a> <a href="https://t.me/xspes"><b>@xspes</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/yuIlariy"><img src="https://cdn.simpleicons.org/github/181717" height="18" alt="GitHub"></a> <a href="https://github.com/yuIlariy"><b>yuIlariy</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://tiktok.com/@zeddilya"><img src="https://cdn.simpleicons.org/tiktok/000000" height="18" alt="TikTok"></a> <a href="https://tiktok.com/@zeddilya"><b>@zeddilya</b></a>
 </p>
 
 </div>
