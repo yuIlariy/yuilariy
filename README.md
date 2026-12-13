@@ -8,10 +8,10 @@
   <sub>🔗&nbsp; find me</sub>
 </p>
 <p align="center">
-  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=plastic&logo=googlechrome&logoColor=white" height="30" alt="Website"></a>
-  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/@xspes-26A5E4?style=plastic&logo=telegram&logoColor=white" height="30" alt="Telegram"></a>
-  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/yuIlariy-181717?style=plastic&logo=github&logoColor=white" height="30" alt="GitHub"></a>
-  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/@zeddilya-000000?style=plastic&logo=tiktok&logoColor=white" height="30" alt="TikTok"></a>
+  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=plastic&logo=googlechrome&logoColor=white" height="46" alt="Website"></a>
+  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/@xspes-26A5E4?style=plastic&logo=telegram&logoColor=white" height="46" alt="Telegram"></a>
+  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/yuIlariy-181717?style=plastic&logo=github&logoColor=white" height="46" alt="GitHub"></a>
+  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/@zeddilya-000000?style=plastic&logo=tiktok&logoColor=white" height="46" alt="TikTok"></a>
 </p>
 
 </div>
