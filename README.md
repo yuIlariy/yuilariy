@@ -53,8 +53,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=yuilariy&show_icons=true&hide_border=true&theme=blue-green" alt="GitHub stats" height="140">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yuilariy&layout=compact&hide_border=true&theme=blue-green" alt="Top languages" height="140">
+  <img src="https://github-readme-stats.shion.dev/api?username=yuilariy&show_icons=true&hide_border=true&theme=blue-green&cache_seconds=21600" alt="GitHub stats" height="140">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yuilariy&layout=compact&hide_border=true&theme=blue-green&cache_seconds=21600" alt="Top languages" height="140">
 </p>
 
 ---
