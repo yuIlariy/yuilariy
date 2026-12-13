@@ -2,7 +2,7 @@
 
 # Hi there, I'm Ilariy 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=1000&lines=Building+vekgram+%E2%80%94+a+modern+async+Telegram+MTProto+framework;Full-stack+Telegram+bots+%26+Infinity+X+%26+AxionOS+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=3ECF8E&center=true&vCenter=true&width=1300&lines=Building+vekgram+%E2%80%94+a+modern+async+Telegram+MTProto+framework;Full-stack+Telegram+bots+%26+Infinity+X+%26+AxionOS+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
 
 <p align="center">
   <sub>🔗&nbsp; find me</sub>
