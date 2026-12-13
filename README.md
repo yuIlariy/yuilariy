@@ -2,8 +2,6 @@
 
 # Hi there, I'm Ilariy 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&pause=1000&color=3ECF8E&center=true&vCenter=true&width=700&lines=Building+vekgram;Telegram+bots+%26+AOSP+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
-
 <p align="center">
   <sub>🔗&nbsp; find me</sub>
 </p>
