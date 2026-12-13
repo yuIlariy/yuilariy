@@ -2,20 +2,16 @@
 
 # Hi there, I'm Ilariy 👋
 
-<p align="center">
-  <a href="https://github.com/yuIlariy"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=3ECF8E&center=true&vCenter=true&width=1300&lines=Building+vekgram+%E2%80%94+a+modern+async+Telegram+MTProto+framework;Full-stack+Telegram+bots+%26+Infinity+X+%26+AxionOS+builds;NAming+%F0%9F%94%90" height="80" alt="Typing animation"></a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&pause=1000&color=3ECF8E&center=true&vCenter=true&width=700&lines=Building+vekgram;Telegram+bots+%26+AOSP+builds;NAming+%F0%9F%94%90)](https://github.com/yuIlariy)
 
 <p align="center">
   <sub>🔗&nbsp; find me</sub>
 </p>
 <p align="center">
-  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=plastic&logo=googlechrome&logoColor=white" height="46" alt="Website"></a>
-  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/@xspes-26A5E4?style=plastic&logo=telegram&logoColor=white" height="46" alt="Telegram"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/yuIlariy-181717?style=plastic&logo=github&logoColor=white" height="46" alt="GitHub"></a>
-  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/@zeddilya-000000?style=plastic&logo=tiktok&logoColor=white" height="46" alt="TikTok"></a>
+  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=plastic&logo=googlechrome&logoColor=white" height="52" alt="Website"></a>
+  <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/@xspes-26A5E4?style=plastic&logo=telegram&logoColor=white" height="52" alt="Telegram"></a>
+  <a href="https://github.com/yuIlariy"><img src="https://img.shields.io/badge/yuIlariy-181717?style=plastic&logo=github&logoColor=white" height="52" alt="GitHub"></a>
+  <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/@zeddilya-000000?style=plastic&logo=tiktok&logoColor=white" height="52" alt="TikTok"></a>
 </p>
 
 </div>
