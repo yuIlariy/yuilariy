@@ -6,7 +6,7 @@
   <sub>🔗&nbsp; find me</sub>
 </p>
 <p align="center">
-  <a href="https://www.fastwhale.app"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=plastic&logo=googlechrome&logoColor=white" height="64" alt="Website"></a>
+  <a href="https://www.fasterwhale.com"><img src="https://img.shields.io/badge/fastwhale.app-3ECF8E?style=plastic&logo=googlechrome&logoColor=white" height="64" alt="Website"></a>
   <a href="https://t.me/xspes"><img src="https://img.shields.io/badge/@xspes-26A5E4?style=plastic&logo=telegram&logoColor=white" height="64" alt="Telegram"></a>
   <a href="https://tiktok.com/@zeddilya"><img src="https://img.shields.io/badge/@zeddilya-000000?style=plastic&logo=tiktok&logoColor=white" height="64" alt="TikTok"></a>
 </p>
