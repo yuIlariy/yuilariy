@@ -22,7 +22,6 @@
 | [**vekgram**](https://github.com/yuIlariy/vekgram) | Async Telegram MTProto framework — drop-in Pyrogram replacement |
 | **Telegram bots** | Full-stack file & download bots |
 | **AOSP builds** | Infinity X & AxionOS for Redmi 12C / POCO C55 (`earth`) |
-| [**FastWhale**](https://www.fastwhale.app) | Personal site |
 
 ---
 
